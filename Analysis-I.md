@@ -13,9 +13,6 @@ data, ulab = segment(ts, times[1:end-1], labels, 0.0, dur, 0.02);
 # NOTE: above we exclude the final event as that is the end-of-experiment marker, not
 # a stimulus onset (like the others), thus we use times[1:end-1]
 
-# in a sense, data[1] is like a raster plot only including condition 1 where
-# a entry of 0 indicates no spike, and a 1 (or more) indicates spikes
-
 # pre-allocate our vector of mean spike-counts
 response = zeros(length(ulab))
 
