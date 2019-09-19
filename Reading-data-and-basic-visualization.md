@@ -36,13 +36,13 @@ param
 # read in the event channel from the data file
 #   <codes> are event codes (1 (0x01) - 255 (0xff))
 #   <times> are the times at which each event occurred 
-codes, times, _ = read_channel(rdf, 2)
+codes, times = read_channel(rdf, 2)
 
 # get the label for each trial (in this case, the orientation)
 labels = trial_labels(param, codes)
 
 # read in the data (voltage over time)
-d, _, _ = read_channel(rdf, 1);
+d, _ = read_channel(rdf, 1);
 
 # let's plot the data and the events
 using PyPlot, Colors
