@@ -66,7 +66,10 @@ for k = 1:length(ulab)
     # the format is  x11, x21...  y11, y21, so given x*1 == x*2 we get vertical lines
     #                x12, x22...  y12, y22
 
-    plot([times[kl]', times[kl]'], [-0.5, 1.0], color=get_rgb(colors[k]), label="$(ulab[k])")
+    hl = plot([times[kl]', times[kl]'], [-0.5, 1.0], "--", color=get_rgb(colors[k]), linewidth=3)[1]
+
+    # we're only going to label on line per condition are all have the same color
+    hl.set_label("$(ulab[k])")
 end
 
 # display the legend
