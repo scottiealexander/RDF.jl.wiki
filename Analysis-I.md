@@ -22,6 +22,6 @@ end
 # and plot it
 plot(ulab, response, linewidth=3)
 xlabel("Orientation (degrees)", fontsize=14)
-ylabel("Mean spike count per trial", fontsize=14)
+ylabel("Mean spike count", fontsize=14)
 
 ```
